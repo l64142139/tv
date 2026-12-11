@@ -108,9 +108,9 @@ http://39.134.61.206/TVOD/88888888/224/3221227296/index.m3u8
 #EXTINF:-1 group-title="卫视频道",动作电影
 http://39.134.61.206/TVOD/88888888/224/3221227298/index.m3u8
 #EXTINF:-1 group-title="卫视频道",中天新闻
-https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8
+http://dev.sugonedu.com:8081/live/999ztxw.m3u8
 #EXTINF:-1 group-title="卫视频道",凤凰中文
-http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flvkey=txiptv&playlive=1&authid=0$广西广电
+http://120.198.84.146:9901/tsfile/live/1053_1.m3u8
 #EXTINF:-1 group-title="辽宁频道",辽宁卫视
 http://39.134.61.206/TVOD/88888888/224/3221226425/index.m3u8
 #EXTINF:-1 group-title="辽宁频道",辽宁北方
