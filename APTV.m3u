@@ -198,8 +198,6 @@ http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227651/index.m3u8
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227655/index.m3u8
 #EXTINF:-1 tvg-name="辽宁体育休闲" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/辽宁/辽宁体育休闲.png" group-title="辽宁频道",辽宁体育休闲
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227642/index.m3u8
-#EXTINF:-1 tvg-name="辽宁宜佳购物" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/辽宁/辽宁宜佳购物.png" group-title="辽宁频道",辽宁宜佳购物
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227557/index.m3u8
 #EXTINF:-1 tvg-name="沈阳新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/辽宁/沈阳新闻综合.png" group-title="辽宁频道",沈阳新闻综合
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227563/index.m3u8
 #EXTINF:-1 tvg-name="盘锦都市" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/辽宁/盘锦.png" group-title="辽宁频道",盘锦都市
@@ -326,16 +324,6 @@ http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227724/index.m3u8
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227727/index.m3u8
 #EXTINF:-1 tvg-name="CHC影迷电影" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CHC影迷电影.png" group-title="CHC频道",CHC影迷电影
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227635/index.m3u8
-#EXTINF:-1 tvg-name="好享购物" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/购物/好享购物.png" group-title="购物频道",好享购物
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221226663/index.m3u8
-#EXTINF:-1 tvg-name="家有购物" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/购物/家有购物.png" group-title="购物频道",家有购物
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227703/index.m3u8
-#EXTINF:-1 tvg-name="央广购物" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/购物/央广购物.png" group-title="购物频道",央广购物
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227581/index.m3u8
-#EXTINF:-1 tvg-name="优购物" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/优购物.png" group-title="购物频道",优购物
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227578/index.m3u8
-#EXTINF:-1 tvg-name="聚鲨环球精选" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/聚鲨环球.png" group-title="购物频道",聚鲨环球精选
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227667/index.m3u8
 #EXTINF:-1 group-title="小品轮播",警察与小偷
 https://txmov2.a.kwimgs.com/bs3/video-hls/5192368981698476185_hlsb.m3u8
 #EXTINF:-1 group-title="小品轮播",主角与配角
