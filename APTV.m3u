@@ -176,6 +176,10 @@ http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227497/index.m3u8
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227491/index.m3u8
 #EXTINF:-1 tvg-name="青海安多卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/青海/青海安多卫视.png" group-title="卫视频道",青海安多卫视
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227561/index.m3u8
+#EXTINF:-1 tvg-name="中天新闻" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/中天新闻.png" group-title="卫视频道",中天新闻
+http://dev.sugonedu.com:8081/live/999ztxw.m3u8
+#EXTINF:-1 tvg-name="凤凰中文台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/凤凰中文台.png" group-title="卫视频道",凤凰中文台
+http://120.198.84.146:9901/tsfile/live/1053_1.m3u8
 #EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/辽宁卫视.png" group-title="辽宁频道",辽宁卫视
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227570/index.m3u8
 #EXTINF:-1 tvg-name="辽宁北方" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/辽宁/辽宁北方.png" group-title="辽宁频道",辽宁北方
