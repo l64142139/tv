@@ -208,7 +208,10 @@ http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227751/index.m3u8
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227662/index.m3u8
 #EXTINF:-1 tvg-name="阜新新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/辽宁/阜新新闻综合.png" group-title="辽宁频道",阜新新闻综合
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227717/index.m3u8
+#EXTINF:-1 tvg-name="中天新闻" group-title="港澳台频道",中天新闻
+http://70.39.201.210/gatt/?id=gat%3A%3Acti-news
 #EXTINF:-1 tvg-name="凤凰中文" group-title="港澳台频道",凤凰中文
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.184:9092
 http://70.39.201.210/gatt/?id=gat%3A%3Afhzw
 #EXTINF:-1 tvg-name="凤凰资讯" group-title="港澳台频道",凤凰资讯
 http://70.39.201.210/gatt/?id=gat%3A%3Afhzx
@@ -228,8 +231,6 @@ http://70.39.201.210/gatt/?id=gat%3A%3Atvb-xinghe-y
 http://70.39.201.210/gatt/?id=gat%3A%3Atvbs
 #EXTINF:-1 tvg-name="TVBS新闻" group-title="港澳台频道",TVBS新闻
 http://70.39.201.210/gatt/?id=gat%3A%3Atvbs-news
-#EXTINF:-1 tvg-name="中天新闻" group-title="港澳台频道",中天新闻
-http://70.39.201.210/gatt/?id=gat%3A%3Acti-news
 #EXTINF:-1 tvg-name="寰宇新闻" group-title="港澳台频道",寰宇新闻
 http://70.39.201.210/gatt/?id=gat%3A%3Aglobal-news
 #EXTINF:-1 tvg-name="寰宇新闻台湾" group-title="港澳台频道",寰宇新闻台湾
