@@ -1,0 +1,27 @@
+name: sync-aptv
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/sync-aptv.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch APTV.m3u from CDN
+        run: |
+          curl -fsSL "https://aka.doubaocdn.com/s/1bjUzlD2xY" -o APTV.m3u
+          ls -l APTV.m3u
+          head -3 APTV.m3u
+      - name: Commit if changed
+        run: |
+          git config user.name "l64142139"
+          git config user.email "l64142139@users.noreply.github.com"
+          git add APTV.m3u
+          git commit -m "sync: update APTV.m3u with 4K channels" || echo "no change"
+          git push
