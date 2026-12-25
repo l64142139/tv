@@ -208,6 +208,304 @@ http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227751/index.m3u8
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227662/index.m3u8
 #EXTINF:-1 tvg-name="阜新新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/辽宁/阜新新闻综合.png" group-title="辽宁频道",阜新新闻综合
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227717/index.m3u8
+#EXTINF:-1 tvg-name="凤凰中文" group-title="港澳台频道",凤凰中文
+http://70.39.201.210/gatt/?id=gat%3A%3Afhzw
+#EXTINF:-1 tvg-name="凤凰资讯" group-title="港澳台频道",凤凰资讯
+http://70.39.201.210/gatt/?id=gat%3A%3Afhzx
+#EXTINF:-1 tvg-name="凤凰香港" group-title="港澳台频道",凤凰香港
+http://70.39.201.210/gatt/?id=gat%3A%3Afhhk
+#EXTINF:-1 tvg-name="TVB翡翠" group-title="港澳台频道",TVB翡翠
+http://70.39.201.210/gatt/?id=gat%3A%3Atvb-fc
+#EXTINF:-1 tvg-name="TVB明珠" group-title="港澳台频道",TVB明珠
+http://70.39.201.210/gatt/?id=gat%3A%3Atvb-pear
+#EXTINF:-1 tvg-name="TVBPLUS" group-title="港澳台频道",TVBPLUS
+http://70.39.201.210/gatt/?id=gat%3A%3Atvb-j2
+#EXTINF:-1 tvg-name="TVB赛马" group-title="港澳台频道",TVB赛马
+http://70.39.201.210/gatt/?id=gat%3A%3Ahkc18
+#EXTINF:-1 tvg-name="TVB星河" group-title="港澳台频道",TVB星河
+http://70.39.201.210/gatt/?id=gat%3A%3Atvb-xinghe-y
+#EXTINF:-1 tvg-name="TVBS" group-title="港澳台频道",TVBS
+http://70.39.201.210/gatt/?id=gat%3A%3Atvbs
+#EXTINF:-1 tvg-name="TVBS新闻" group-title="港澳台频道",TVBS新闻
+http://70.39.201.210/gatt/?id=gat%3A%3Atvbs-news
+#EXTINF:-1 tvg-name="中天新闻" group-title="港澳台频道",中天新闻
+http://70.39.201.210/gatt/?id=gat%3A%3Acti-news
+#EXTINF:-1 tvg-name="寰宇新闻" group-title="港澳台频道",寰宇新闻
+http://70.39.201.210/gatt/?id=gat%3A%3Aglobal-news
+#EXTINF:-1 tvg-name="寰宇新闻台湾" group-title="港澳台频道",寰宇新闻台湾
+http://70.39.201.210/gatt/?id=gat%3A%3Aglobal-news-tw
+#EXTINF:-1 tvg-name="东森新闻" group-title="港澳台频道",东森新闻
+http://70.39.201.210/gatt/?id=gat%3A%3Aebc-news
+#EXTINF:-1 tvg-name="华视新闻" group-title="港澳台频道",华视新闻
+http://70.39.201.210/gatt/?id=gat%3A%3Acts-news
+#EXTINF:-1 tvg-name="中视新闻" group-title="港澳台频道",中视新闻
+http://70.39.201.210/gatt/?id=gat%3A%3Actv-news
+#EXTINF:-1 tvg-name="三立新闻" group-title="港澳台频道",三立新闻
+http://70.39.201.210/gatt/?id=gat%3A%3Asettv-news
+#EXTINF:-1 tvg-name="非凡新闻" group-title="港澳台频道",非凡新闻
+http://70.39.201.210/gatt/?id=gat%3A%3Aunique-news
+#EXTINF:-1 tvg-name="民视新闻" group-title="港澳台频道",民视新闻
+http://70.39.201.210/gatt/?id=gat%3A%3Aftv-news
+#EXTINF:-1 tvg-name="台视新闻" group-title="港澳台频道",台视新闻
+http://70.39.201.210/gatt/?id=gat%3A%3Attv-news
+#EXTINF:-1 tvg-name="年代新闻" group-title="港澳台频道",年代新闻
+http://70.39.201.210/gatt/?id=gat%3A%3Aera-news
+#EXTINF:-1 tvg-name="镜新闻" group-title="港澳台频道",镜新闻
+http://70.39.201.210/gatt/?id=gat%3A%3Amnews
+#EXTINF:-1 tvg-name="壹新闻" group-title="港澳台频道",壹新闻
+http://70.39.201.210/gatt/?id=gat%3A%3Anexttv
+#EXTINF:-1 tvg-name="中视" group-title="港澳台频道",中视
+http://70.39.201.210/gatt/?id=gat%3A%3Actv
+#EXTINF:-1 tvg-name="民视" group-title="港澳台频道",民视
+http://70.39.201.210/gatt/?id=gat%3A%3Aftv
+#EXTINF:-1 tvg-name="华视" group-title="港澳台频道",华视
+http://70.39.201.210/gatt/?id=gat%3A%3Acts
+#EXTINF:-1 tvg-name="公视" group-title="港澳台频道",公视
+http://70.39.201.210/gatt/?id=gat%3A%3Apts
+#EXTINF:-1 tvg-name="台视" group-title="港澳台频道",台视
+http://70.39.201.210/gatt/?id=gat%3A%3Attv
+#EXTINF:-1 tvg-name="TVBS精彩" group-title="港澳台频道",TVBS精彩
+http://70.39.201.210/gatt/?id=gat%3A%3Atvbs-jc
+#EXTINF:-1 tvg-name="TVBS台剧" group-title="港澳台频道",TVBS台剧
+http://70.39.201.210/gatt/?id=gat%3A%3Atvbs-tj
+#EXTINF:-1 tvg-name="TVBS欢乐" group-title="港澳台频道",TVBS欢乐
+http://70.39.201.210/gatt/?id=gat%3A%3Atvbs-huanle
+#EXTINF:-1 tvg-name="TVBS亚洲" group-title="港澳台频道",TVBS亚洲
+http://70.39.201.210/gatt/?id=gat%3A%3Atvbs-asia
+#EXTINF:-1 tvg-name="中视精彩" group-title="港澳台频道",中视精彩
+http://70.39.201.210/gatt/?id=gat%3A%3Actv-jc
+#EXTINF:-1 tvg-name="中天娱乐" group-title="港澳台频道",中天娱乐
+http://70.39.201.210/gatt/?id=gat%3A%3Acti-yule
+#EXTINF:-1 tvg-name="中天综合" group-title="港澳台频道",中天综合
+http://70.39.201.210/gatt/?id=gat%3A%3Acti-metro
+#EXTINF:-1 tvg-name="台视综合" group-title="港澳台频道",台视综合
+http://70.39.201.210/gatt/?id=gat%3A%3Attv-metro
+#EXTINF:-1 tvg-name="台视财经" group-title="港澳台频道",台视财经
+http://70.39.201.210/gatt/?id=gat%3A%3Attv-finance
+#EXTINF:-1 tvg-name="东森电影" group-title="港澳台频道",东森电影
+http://70.39.201.210/gatt/?id=gat%3A%3Aebc-movie
+#EXTINF:-1 tvg-name="东森洋片" group-title="港澳台频道",东森洋片
+http://70.39.201.210/gatt/?id=gat%3A%3Aebc-emovie
+#EXTINF:-1 tvg-name="东森综合" group-title="港澳台频道",东森综合
+http://70.39.201.210/gatt/?id=gat%3A%3Aebc-metro
+#EXTINF:-1 tvg-name="民视影剧" group-title="港澳台频道",民视影剧
+http://70.39.201.210/gatt/?id=gat%3A%3Aftv-drama
+#EXTINF:-1 tvg-name="民视综艺" group-title="港澳台频道",民视综艺
+http://70.39.201.210/gatt/?id=gat%3A%3Aftv-reality
+#EXTINF:-1 tvg-name="民视第1" group-title="港澳台频道",民视第1
+http://70.39.201.210/gatt/?id=gat%3A%3Aftv-first
+#EXTINF:-1 tvg-name="民视台湾" group-title="港澳台频道",民视台湾
+http://70.39.201.210/gatt/?id=gat%3A%3Aftv-tw
+#EXTINF:-1 tvg-name="民视旅游" group-title="港澳台频道",民视旅游
+http://70.39.201.210/gatt/?id=gat%3A%3Aftv-travel
+#EXTINF:-1 tvg-name="三立INEWS" group-title="港澳台频道",三立INEWS
+http://70.39.201.210/gatt/?id=gat%3A%3Asettv-inews
+#EXTINF:-1 tvg-name="三立综合" group-title="港澳台频道",三立综合
+http://70.39.201.210/gatt/?id=gat%3A%3Asettv-metro
+#EXTINF:-1 tvg-name="三立台湾" group-title="港澳台频道",三立台湾
+http://70.39.201.210/gatt/?id=gat%3A%3Asettv-taiwan
+#EXTINF:-1 tvg-name="八大第1" group-title="港澳台频道",八大第1
+http://70.39.201.210/gatt/?id=gat%3A%3Agtv-first
+#EXTINF:-1 tvg-name="八大精彩" group-title="港澳台频道",八大精彩
+http://70.39.201.210/gatt/?id=gat%3A%3Agtv-jc
+#EXTINF:-1 tvg-name="八大娱乐" group-title="港澳台频道",八大娱乐
+http://70.39.201.210/gatt/?id=gat%3A%3Agtv-yule
+#EXTINF:-1 tvg-name="八大综合" group-title="港澳台频道",八大综合
+http://70.39.201.210/gatt/?id=gat%3A%3Agtv-metro
+#EXTINF:-1 tvg-name="八大综艺" group-title="港澳台频道",八大综艺
+http://70.39.201.210/gatt/?id=gat%3A%3Agtv-reality
+#EXTINF:-1 tvg-name="八大戏剧" group-title="港澳台频道",八大戏剧
+http://70.39.201.210/gatt/?id=gat%3A%3Agtv-drama
+#EXTINF:-1 tvg-name="纬来体育" group-title="港澳台频道",纬来体育
+http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-sport
+#EXTINF:-1 tvg-name="纬来戏剧" group-title="港澳台频道",纬来戏剧
+http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-drama
+#EXTINF:-1 tvg-name="纬来娱乐" group-title="港澳台频道",纬来娱乐
+http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-yule
+#EXTINF:-1 tvg-name="纬来电影" group-title="港澳台频道",纬来电影
+http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-movie
+#EXTINF:-1 tvg-name="纬来精彩" group-title="港澳台频道",纬来精彩
+http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-jc
+#EXTINF:-1 tvg-name="纬来综合" group-title="港澳台频道",纬来综合
+http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-metro
+#EXTINF:-1 tvg-name="靖天电影" group-title="港澳台频道",靖天电影
+http://70.39.201.210/gatt/?id=gat%3A%3Ajtdy
+#EXTINF:-1 tvg-name="靖天国际" group-title="港澳台频道",靖天国际
+http://70.39.201.210/gatt/?id=gat%3A%3Ajtgj
+#EXTINF:-1 tvg-name="靖天映画" group-title="港澳台频道",靖天映画
+http://70.39.201.210/gatt/?id=gat%3A%3Ajtyh
+#EXTINF:-1 tvg-name="靖天娱乐" group-title="港澳台频道",靖天娱乐
+http://70.39.201.210/gatt/?id=gat%3A%3Ajtyl
+#EXTINF:-1 tvg-name="靖天资讯" group-title="港澳台频道",靖天资讯
+http://70.39.201.210/gatt/?id=gat%3A%3Ajtzx
+#EXTINF:-1 tvg-name="靖天综合" group-title="港澳台频道",靖天综合
+http://70.39.201.210/gatt/?id=gat%3A%3Ajtzh
+#EXTINF:-1 tvg-name="靖洋戏剧" group-title="港澳台频道",靖洋戏剧
+http://70.39.201.210/gatt/?id=gat%3A%3Ajyxj
+#EXTINF:-1 tvg-name="壹电影" group-title="港澳台频道",壹电影
+http://70.39.201.210/gatt/?id=gat%3A%3Anexttv-movie
+#EXTINF:-1 tvg-name="龙祥时代" group-title="港澳台频道",龙祥时代
+http://70.39.201.210/gatt/?id=gat%3A%3Alstime
+#EXTINF:-1 tvg-name="龙华经典" group-title="港澳台频道",龙华经典
+http://70.39.201.210/gatt/?id=gat%3A%3Altv-classic
+#EXTINF:-1 tvg-name="龙华卡通" group-title="港澳台频道",龙华卡通
+http://70.39.201.210/gatt/?id=gat%3A%3Altv-kt
+#EXTINF:-1 tvg-name="龙华偶像" group-title="港澳台频道",龙华偶像
+http://70.39.201.210/gatt/?id=gat%3A%3Altv-idol
+#EXTINF:-1 tvg-name="龙华日韩" group-title="港澳台频道",龙华日韩
+http://70.39.201.210/gatt/?id=gat%3A%3Altv-rihan
+#EXTINF:-1 tvg-name="龙华戏剧" group-title="港澳台频道",龙华戏剧
+http://70.39.201.210/gatt/?id=gat%3A%3Altv-drama
+#EXTINF:-1 tvg-name="龙华电影" group-title="港澳台频道",龙华电影
+http://70.39.201.210/gatt/?id=gat%3A%3Altv-movies
+#EXTINF:-1 tvg-name="龙华洋片" group-title="港澳台频道",龙华洋片
+http://70.39.201.210/gatt/?id=gat%3A%3Altv-ie
+#EXTINF:-1 tvg-name="动物星球" group-title="港澳台频道",动物星球
+http://70.39.201.210/gatt/?id=gat%3A%3Aanimal-planet
+#EXTINF:-1 tvg-name="美食星球" group-title="港澳台频道",美食星球
+http://70.39.201.210/gatt/?id=gat%3A%3Afood-planet
+#EXTINF:-1 tvg-name="亚洲旅游" group-title="港澳台频道",亚洲旅游
+http://70.39.201.210/gatt/?id=gat%3A%3Aasia-travel
+#EXTINF:-1 tvg-name="国家地理" group-title="港澳台频道",国家地理
+http://70.39.201.210/gatt/?id=gat%3A%3Anatgeo
+#EXTINF:-1 tvg-name="韩国娱乐" group-title="港澳台频道",韩国娱乐
+http://70.39.201.210/gatt/?id=gat%3A%3Akmtv
+#EXTINF:-1 tvg-name="客家电视" group-title="港澳台频道",客家电视
+http://70.39.201.210/gatt/?id=gat%3A%3Ahakkatv
+#EXTINF:-1 tvg-name="TVB无线新闻" group-title="港澳台频道",TVB无线新闻
+http://70.39.201.210/gatt/?id=gat%3A%3Atvb-news
+#EXTINF:-1 tvg-name="TVB娱乐新闻" group-title="港澳台频道",TVB娱乐新闻
+http://70.39.201.210/gatt/?id=gat%3A%3Atvb-ylxw
+#EXTINF:-1 tvg-name="NOW新闻" group-title="港澳台频道",NOW新闻
+http://70.39.201.210/gatt/?id=gat%3A%3Anow-news
+#EXTINF:-1 tvg-name="HOY76" group-title="港澳台频道",HOY76
+http://70.39.201.210/gatt/?id=gat%3A%3Ahoy76
+#EXTINF:-1 tvg-name="HOY77" group-title="港澳台频道",HOY77
+http://70.39.201.210/gatt/?id=gat%3A%3Ahoy77
+#EXTINF:-1 tvg-name="HOY78" group-title="港澳台频道",HOY78
+http://70.39.201.210/gatt/?id=gat%3A%3Ahoy78
+#EXTINF:-1 tvg-name="RHK31" group-title="港澳台频道",RHK31
+http://70.39.201.210/gatt/?id=gat%3A%3Arhk31
+#EXTINF:-1 tvg-name="RHK32" group-title="港澳台频道",RHK32
+http://70.39.201.210/gatt/?id=gat%3A%3Arhk32
+#EXTINF:-1 tvg-name="VIUTV" group-title="港澳台频道",VIUTV
+http://70.39.201.210/gatt/?id=gat%3A%3Aviutv
+#EXTINF:-1 tvg-name="VIUTV6" group-title="港澳台频道",VIUTV6
+http://70.39.201.210/gatt/?id=gat%3A%3Aviutv6
+#EXTINF:-1 tvg-name="VIUTV剧集" group-title="港澳台频道",VIUTV剧集
+http://70.39.201.210/gatt/?id=gat%3A%3Aviutv-drama
+#EXTINF:-1 tvg-name="TVB1" group-title="港澳台频道",TVB1
+http://70.39.201.210/gatt/?id=gat%3A%3Atvb1
+#EXTINF:-1 tvg-name="TVBE" group-title="港澳台频道",TVBE
+http://70.39.201.210/gatt/?id=gat%3A%3Atvbe
+#EXTINF:-1 tvg-name="TVBJ1" group-title="港澳台频道",TVBJ1
+http://70.39.201.210/gatt/?id=gat%3A%3Atvbj1
+#EXTINF:-1 tvg-name="TVB生活" group-title="港澳台频道",TVB生活
+http://70.39.201.210/gatt/?id=gat%3A%3Atvb-life
+#EXTINF:-1 tvg-name="TVB体育" group-title="港澳台频道",TVB体育
+http://70.39.201.210/gatt/?id=gat%3A%3Atvb-sports
+#EXTINF:-1 tvg-name="TVB翡翠剧集" group-title="港澳台频道",TVB翡翠剧集
+http://70.39.201.210/gatt/?id=gat%3A%3Atvb-drama
+#EXTINF:-1 tvg-name="TVB黄金翡翠" group-title="港澳台频道",TVB黄金翡翠
+http://70.39.201.210/gatt/?id=gat%3A%3Agolden-jade
+#EXTINF:-1 tvg-name="TVB黄金华剧" group-title="港澳台频道",TVB黄金华剧
+http://70.39.201.210/gatt/?id=gat%3A%3Atvb-chinese-drama
+#EXTINF:-1 tvg-name="TVB千禧经典" group-title="港澳台频道",TVB千禧经典
+http://70.39.201.210/gatt/?id=gat%3A%3Atvb-classic
+#EXTINF:-1 tvg-name="TVB华语剧" group-title="港澳台频道",TVB华语剧
+http://70.39.201.210/gatt/?id=gat%3A%3Atvb-chinese-drama
+#EXTINF:-1 tvg-name="TVB明珠剧集" group-title="港澳台频道",TVB明珠剧集
+http://70.39.201.210/gatt/?id=gat%3A%3Atvb-pear-drama
+#EXTINF:-1 tvg-name="TVB亚洲剧" group-title="港澳台频道",TVB亚洲剧
+http://70.39.201.210/gatt/?id=gat%3A%3Atvb-asia-drama
+#EXTINF:-1 tvg-name="TVB武侠" group-title="港澳台频道",TVB武侠
+http://70.39.201.210/gatt/?id=gat%3A%3Atvb-gongfu-y
+#EXTINF:-1 tvg-name="TVB奖门人" group-title="港澳台频道",TVB奖门人
+http://70.39.201.210/gatt/?id=gat%3A%3Atvb-jmr
+#EXTINF:-1 tvg-name="TVB金曲" group-title="港澳台频道",TVB金曲
+http://70.39.201.210/gatt/?id=gat%3A%3Atvb-jq
+#EXTINF:-1 tvg-name="TVB综艺" group-title="港澳台频道",TVB综艺
+http://70.39.201.210/gatt/?id=gat%3A%3Atvb-zy
+#EXTINF:-1 tvg-name="TVB煲剧" group-title="港澳台频道",TVB煲剧
+http://70.39.201.210/gatt/?id=gat%3A%3Atvb-bj
+#EXTINF:-1 tvg-name="TVB话当年" group-title="港澳台频道",TVB话当年
+http://70.39.201.210/gatt/?id=gat%3A%3Atvb-hdn
+#EXTINF:-1 tvg-name="TVB剧场" group-title="港澳台频道",TVB剧场
+http://70.39.201.210/gatt/?id=gat%3A%3Atvb-jc
+#EXTINF:-1 tvg-name="TVB少儿" group-title="港澳台频道",TVB少儿
+http://70.39.201.210/gatt/?id=gat%3A%3Atvb-kids
+#EXTINF:-1 tvg-name="TVB识食" group-title="港澳台频道",TVB识食
+http://70.39.201.210/gatt/?id=gat%3A%3Atvb-ss
+#EXTINF:-1 tvg-name="TVB识叹" group-title="港澳台频道",TVB识叹
+http://70.39.201.210/gatt/?id=gat%3A%3Atvb-st
+#EXTINF:-1 tvg-name="TVB戏曲" group-title="港澳台频道",TVB戏曲
+http://70.39.201.210/gatt/?id=gat%3A%3Atvb-xiqu
+#EXTINF:-1 tvg-name="TVB粤语片" group-title="港澳台频道",TVB粤语片
+http://70.39.201.210/gatt/?id=gat%3A%3Atvb-yueyu
+#EXTINF:-1 tvg-name="NOW财经" group-title="港澳台频道",NOW财经
+http://70.39.201.210/gatt/?id=gat%3A%3Anow-finance
+#EXTINF:-1 tvg-name="NOW华剧" group-title="港澳台频道",NOW华剧
+http://70.39.201.210/gatt/?id=gat%3A%3Anow-chinese-drama
+#EXTINF:-1 tvg-name="NOW剧集" group-title="港澳台频道",NOW剧集
+http://70.39.201.210/gatt/?id=gat%3A%3Anow-drama
+#EXTINF:-1 tvg-name="NOW直播" group-title="港澳台频道",NOW直播
+http://70.39.201.210/gatt/?id=gat%3A%3Anow-live
+#EXTINF:-1 tvg-name="NOW爆谷" group-title="港澳台频道",NOW爆谷
+http://70.39.201.210/gatt/?id=gat%3A%3Anow-baogu-y
+#EXTINF:-1 tvg-name="NOW星影" group-title="港澳台频道",NOW星影
+http://70.39.201.210/gatt/?id=gat%3A%3Anow-superstars-y
+#EXTINF:-1 tvg-name="美亚电影" group-title="港澳台频道",美亚电影
+http://70.39.201.210/gatt/?id=gat%3A%3Ameiah-movies-y
+#EXTINF:-1 tvg-name="天映经典" group-title="港澳台频道",天映经典
+http://70.39.201.210/gatt/?id=gat%3A%3Acccm
+#EXTINF:-1 tvg-name="天映电影" group-title="港澳台频道",天映电影
+http://70.39.201.210/gatt/?id=gat%3A%3Acccm-movie
+#EXTINF:-1 tvg-name="中国电影" group-title="港澳台频道",中国电影
+http://70.39.201.210/gatt/?id=gat%3A%3Achina-movie
+#EXTINF:-1 tvg-name="FGM电影" group-title="港澳台频道",FGM电影
+http://70.39.201.210/gatt/?id=gat%3A%3Afgm-movie
+#EXTINF:-1 tvg-name="POPC" group-title="港澳台频道",POPC
+http://70.39.201.210/gatt/?id=gat%3A%3Apopc
+#EXTINF:-1 tvg-name="THRILL" group-title="港澳台频道",THRILL
+http://70.39.201.210/gatt/?id=gat%3A%3Athrill
+#EXTINF:-1 tvg-name="八度空间" group-title="港澳台频道",八度空间
+http://70.39.201.210/gatt/?id=gat%3A%3Abdkj
+#EXTINF:-1 tvg-name="华艺中文" group-title="港澳台频道",华艺中文
+http://70.39.201.210/gatt/?id=gat%3A%3Ahyzw
+#EXTINF:-1 tvg-name="创世电视" group-title="港澳台频道",创世电视
+http://70.39.201.210/gatt/?id=gat%3A%3Acstv
+#EXTINF:-1 tvg-name="澳视澳门" group-title="港澳台频道",澳视澳门
+http://70.39.201.210/gatt/?id=gat%3A%3Aasam
+#EXTINF:-1 tvg-name="原住民" group-title="港澳台频道",原住民
+http://70.39.201.210/gatt/?id=gat%3A%3Aymtv
+#EXTINF:-1 tvg-name="非凡商业" group-title="港澳台频道",非凡商业
+http://70.39.201.210/gatt/?id=gat%3A%3Aunique-business
+#EXTINF:-1 tvg-name="年代MUCH" group-title="港澳台频道",年代MUCH
+http://70.39.201.210/gatt/?id=gat%3A%3Aera-much
+#EXTINF:-1 tvg-name="ELTA日韩" group-title="港澳台频道",ELTA日韩
+http://70.39.201.210/gatt/?id=gat%3A%3Aelta-rihua
+#EXTINF:-1 tvg-name="ELTA体育1" group-title="港澳台频道",ELTA体育1
+http://70.39.201.210/gatt/?id=gat%3A%3Aelta-sport1
+#EXTINF:-1 tvg-name="ELTA体育2" group-title="港澳台频道",ELTA体育2
+http://70.39.201.210/gatt/?id=gat%3A%3Aelta-sport2
+#EXTINF:-1 tvg-name="ELTA体育3" group-title="港澳台频道",ELTA体育3
+http://70.39.201.210/gatt/?id=gat%3A%3Aelta-sport3
+#EXTINF:-1 tvg-name="ELTA体育4" group-title="港澳台频道",ELTA体育4
+http://70.39.201.210/gatt/?id=gat%3A%3Aelta-sport4
+#EXTINF:-1 tvg-name="ELTA影剧" group-title="港澳台频道",ELTA影剧
+http://70.39.201.210/gatt/?id=gat%3A%3Aelta-drama
+#EXTINF:-1 tvg-name="ELTA综合" group-title="港澳台频道",ELTA综合
+http://70.39.201.210/gatt/?id=gat%3A%3Aelta-metro
+#EXTINF:-1 tvg-name="EYE旅游" group-title="港澳台频道",EYE旅游
+http://70.39.201.210/gatt/?id=gat%3A%3Aeyetv-travel
+#EXTINF:-1 tvg-name="EYE戏剧" group-title="港澳台频道",EYE戏剧
+http://70.39.201.210/gatt/?id=gat%3A%3Aeyetv-drama
+#EXTINF:-1 tvg-name="MOMO亲子" group-title="港澳台频道",MOMO亲子
+http://70.39.201.210/gatt/?id=gat%3A%3Amomo-kids
+#EXTINF:-1 tvg-name="金光布袋戏" group-title="港澳台频道",金光布袋戏
+http://70.39.201.210/gatt/?id=gat%3A%3Ajgbdx
+#EXTINF:-1 tvg-name="综艺大赢家" group-title="港澳台频道",综艺大赢家
+http://70.39.201.210/gatt/?id=gat%3A%3Azydyj
 #EXTINF:-1 tvg-name="睛彩竞技" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/睛彩竞技.png" group-title="咪咕频道",睛彩竞技
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227670/index.m3u8
 #EXTINF:-1 tvg-name="睛彩篮球" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/睛彩篮球.png" group-title="咪咕频道",睛彩篮球
