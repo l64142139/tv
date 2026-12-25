@@ -1,0 +1,21 @@
+name: sync-aptv-playlist
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download merged playlist
+        run: curl -fsSL "https://aka.doubaocdn.com/s/cJaOvqdIuK" -o APTV.m3u
+      - name: Commit updated playlist
+        run: |
+          git config user.name "bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add APTV.m3u
+          git commit -m "新增港澳台频道分组（置于辽宁频道之后）[skip ci]" || echo "no change"
+          git push
