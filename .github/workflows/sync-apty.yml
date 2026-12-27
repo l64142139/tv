@@ -1,0 +1,21 @@
+name: sync-apty
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download playlist
+        run: curl -fsSL "https://aka.doubaocdn.com/s/q8MuLiOqO7" -o APTV.m3u
+      - name: Commit playlist
+        run: |
+          git config user.name "bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add APTV.m3u
+          git commit -m "sync APTV.m3u [skip ci]" || echo "no change"
+          git push
