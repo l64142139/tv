@@ -214,10 +214,12 @@ http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227751/index.m3u8
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227662/index.m3u8
 #EXTINF:-1 tvg-name="阜新新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/辽宁/阜新新闻综合.png" group-title="辽宁频道",阜新新闻综合
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227717/index.m3u8
-#EXTINF:-1 group-title="港澳台频道",POPC
-https://hrtv.118138.xyz/hr/UE9QQw.m3u8
-#EXTINF:-1 group-title="港澳台频道",THRILL
-https://hrtv.118138.xyz/hr/VEhSSUxM.m3u8
+#EXTINF:-1 group-title="港澳台频道",中天新闻
+https://hrtv.118138.xyz/hr/5Lit5aSp5paw6Ze7.m3u8
+#EXTINF:-1 group-title="港澳台频道",凤凰中文
+https://hrtv.118138.xyz/hr/5Yek5Yew5Lit5paH.m3u8
+#EXTINF:-1 group-title="港澳台频道",凤凰资讯
+https://hrtv.118138.xyz/hr/5Yek5Yew6LWE6K6v.m3u8
 #EXTINF:-1 group-title="港澳台频道",TVB 粤语片
 https://hrtv.118138.xyz/hr/VFZCIOeypOivreeJhw.m3u8
 #EXTINF:-1 group-title="港澳台频道",TVB剧集台
@@ -292,10 +294,6 @@ https://hrtv.118138.xyz/hr/VFZC5paw6Ze75Y-w.m3u8
 https://hrtv.118138.xyz/hr/VFZC5peg57q_5paw6Ze7.m3u8
 #EXTINF:-1 group-title="港澳台频道",TVB识食
 https://hrtv.118138.xyz/hr/VFZC6K-G6aOf.m3u8
-#EXTINF:-1 group-title="港澳台频道",凤凰中文
-https://hrtv.118138.xyz/hr/5Yek5Yew5Lit5paH.m3u8
-#EXTINF:-1 group-title="港澳台频道",凤凰资讯
-https://hrtv.118138.xyz/hr/5Yek5Yew6LWE6K6v.m3u8
 #EXTINF:-1 group-title="港澳台频道",有线18
 https://hrtv.118138.xyz/hr/5pyJ57q_MTg.m3u8
 #EXTINF:-1 group-title="港澳台频道",翡翠台
@@ -332,8 +330,6 @@ https://hrtv.118138.xyz/hr/5Lic5qOu5paw6Ze7.m3u8
 https://hrtv.118138.xyz/hr/5Lic5qOu57u85ZCI.m3u8
 #EXTINF:-1 group-title="港澳台频道",中天娱乐
 https://hrtv.118138.xyz/hr/5Lit5aSp5aix5LmQ.m3u8
-#EXTINF:-1 group-title="港澳台频道",中天新闻
-https://hrtv.118138.xyz/hr/5Lit5aSp5paw6Ze7.m3u8
 #EXTINF:-1 group-title="港澳台频道",中视
 https://hrtv.118138.xyz/hr/5Lit6KeG.m3u8
 #EXTINF:-1 group-title="港澳台频道",中视精彩
