@@ -214,177 +214,177 @@ http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227751/index.m3u8
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227662/index.m3u8
 #EXTINF:-1 tvg-name="阜新新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/辽宁/阜新新闻综合.png" group-title="辽宁频道",阜新新闻综合
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227717/index.m3u8
-#EXTINF:-1 group-title="港澳台-电影剧集",POPC
+#EXTINF:-1 group-title="港澳台频道",POPC
 https://hrtv.118138.xyz/hr/UE9QQw.m3u8
-#EXTINF:-1 group-title="港澳台-电影剧集",THRILL
+#EXTINF:-1 group-title="港澳台频道",THRILL
 https://hrtv.118138.xyz/hr/VEhSSUxM.m3u8
-#EXTINF:-1 group-title="港澳台-电影剧集",TVB 粤语片
+#EXTINF:-1 group-title="港澳台频道",TVB 粤语片
 https://hrtv.118138.xyz/hr/VFZCIOeypOivreeJhw.m3u8
-#EXTINF:-1 group-title="港澳台-电影剧集",TVB剧集台
+#EXTINF:-1 group-title="港澳台频道",TVB剧集台
 https://hrtv.118138.xyz/hr/VFZC5Ymn6ZuG5Y-w.m3u8
-#EXTINF:-1 group-title="港澳台-电影剧集",TVB经典台
+#EXTINF:-1 group-title="港澳台频道",TVB经典台
 https://hrtv.118138.xyz/hr/VFZC57uP5YW45Y-w.m3u8
-#EXTINF:-1 group-title="港澳台-电影剧集",东森洋片
+#EXTINF:-1 group-title="港澳台频道",东森洋片
 https://hrtv.118138.xyz/hr/5Lic5qOu5rSL54mH.m3u8
-#EXTINF:-1 group-title="港澳台-电影剧集",东森电影
+#EXTINF:-1 group-title="港澳台频道",东森电影
 https://hrtv.118138.xyz/hr/5Lic5qOu55S15b2x.m3u8
-#EXTINF:-1 group-title="港澳台-电影剧集",中国电影
+#EXTINF:-1 group-title="港澳台频道",中国电影
 https://hrtv.118138.xyz/hr/5Lit5Zu955S15b2x.m3u8
-#EXTINF:-1 group-title="港澳台-电影剧集",八大戏剧
+#EXTINF:-1 group-title="港澳台频道",八大戏剧
 https://hrtv.118138.xyz/hr/5YWr5aSn5oiP5Ymn.m3u8
-#EXTINF:-1 group-title="港澳台-电影剧集",天映电影
+#EXTINF:-1 group-title="港澳台频道",天映电影
 https://hrtv.118138.xyz/hr/5aSp5pig55S15b2x.m3u8
-#EXTINF:-1 group-title="港澳台-电影剧集",天映经典
+#EXTINF:-1 group-title="港澳台频道",天映经典
 https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8
-#EXTINF:-1 group-title="港澳台-电影剧集",民视影剧
+#EXTINF:-1 group-title="港澳台频道",民视影剧
 https://hrtv.118138.xyz/hr/5rCR6KeG5b2x5Ymn.m3u8
-#EXTINF:-1 group-title="港澳台-电影剧集",爱尔达影剧
+#EXTINF:-1 group-title="港澳台频道",爱尔达影剧
 https://hrtv.118138.xyz/hr/54ix5bCU6L6-5b2x5Ymn.m3u8
-#EXTINF:-1 group-title="港澳台-电影剧集",纬来电影
+#EXTINF:-1 group-title="港澳台频道",纬来电影
 https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8
-#EXTINF:-1 group-title="港澳台-电影剧集",美亞電影台
+#EXTINF:-1 group-title="港澳台频道",美亞電影台
 https://hrtv.118138.xyz/hr/576O5Lqe6Zu75b2x5Y-w.m3u8
-#EXTINF:-1 group-title="港澳台-电影剧集",靖洋戏剧
+#EXTINF:-1 group-title="港澳台频道",靖洋戏剧
 https://hrtv.118138.xyz/hr/6Z2W5rSL5oiP5Ymn.m3u8
-#EXTINF:-1 group-title="港澳台-电影剧集",龙华偶像
+#EXTINF:-1 group-title="港澳台频道",龙华偶像
 https://hrtv.118138.xyz/hr/6b6Z5Y2O5YG25YOP.m3u8
-#EXTINF:-1 group-title="港澳台-电影剧集",龙华电影
+#EXTINF:-1 group-title="港澳台频道",龙华电影
 https://hrtv.118138.xyz/hr/6b6Z5Y2O55S15b2x.m3u8
-#EXTINF:-1 group-title="港澳台-电影剧集",龙华经典
+#EXTINF:-1 group-title="港澳台频道",龙华经典
 https://hrtv.118138.xyz/hr/6b6Z5Y2O57uP5YW4.m3u8
-#EXTINF:-1 group-title="港澳台-香港",HOY 76
+#EXTINF:-1 group-title="港澳台频道",HOY 76
 https://hrtv.118138.xyz/hr/SE9ZIDc2.m3u8
-#EXTINF:-1 group-title="港澳台-香港",HOY 77
+#EXTINF:-1 group-title="港澳台频道",HOY 77
 https://hrtv.118138.xyz/hr/SE9ZIDc3.m3u8
-#EXTINF:-1 group-title="港澳台-香港",HOY 78
+#EXTINF:-1 group-title="港澳台频道",HOY 78
 https://hrtv.118138.xyz/hr/SE9ZIDc4.m3u8
-#EXTINF:-1 group-title="港澳台-香港",TVB 功夫粤
+#EXTINF:-1 group-title="港澳台频道",TVB 功夫粤
 https://hrtv.118138.xyz/hr/VFZCIOWKn-Wkq-eypA.m3u8
-#EXTINF:-1 group-title="港澳台-香港",TVB 华语剧
+#EXTINF:-1 group-title="港澳台频道",TVB 华语剧
 https://hrtv.118138.xyz/hr/VFZCIOWNjuivreWJpw.m3u8
-#EXTINF:-1 group-title="港澳台-香港",TVB 奖门人
+#EXTINF:-1 group-title="港澳台频道",TVB 奖门人
 https://hrtv.118138.xyz/hr/VFZCIOWllumXqOS6ug.m3u8
-#EXTINF:-1 group-title="港澳台-香港",TVB 星河
+#EXTINF:-1 group-title="港澳台频道",TVB 星河
 https://hrtv.118138.xyz/hr/VFZCIOaYn-aysw.m3u8
-#EXTINF:-1 group-title="港澳台-香港",TVB 星河粤
+#EXTINF:-1 group-title="港澳台频道",TVB 星河粤
 https://hrtv.118138.xyz/hr/VFZCIOaYn-ays-eypA.m3u8
-#EXTINF:-1 group-title="港澳台-香港",TVB1
+#EXTINF:-1 group-title="港澳台频道",TVB1
 https://hrtv.118138.xyz/hr/VFZCMQ.m3u8
-#EXTINF:-1 group-title="港澳台-香港",TVBE
+#EXTINF:-1 group-title="港澳台频道",TVBE
 https://hrtv.118138.xyz/hr/VFZCRQ.m3u8
-#EXTINF:-1 group-title="港澳台-香港",TVBJ1
+#EXTINF:-1 group-title="港澳台频道",TVBJ1
 https://hrtv.118138.xyz/hr/VFZCSjE.m3u8
-#EXTINF:-1 group-title="港澳台-香港",TVBS
+#EXTINF:-1 group-title="港澳台频道",TVBS
 https://hrtv.118138.xyz/hr/VFZCUw.m3u8
-#EXTINF:-1 group-title="港澳台-香港",TVBS新闻
+#EXTINF:-1 group-title="港澳台频道",TVBS新闻
 https://hrtv.118138.xyz/hr/VFZCU-aWsOmXuw.m3u8
-#EXTINF:-1 group-title="港澳台-香港",TVBS欢乐
+#EXTINF:-1 group-title="港澳台频道",TVBS欢乐
 https://hrtv.118138.xyz/hr/VFZCU-asouS5kA.m3u8
-#EXTINF:-1 group-title="港澳台-香港",TVBS精彩
+#EXTINF:-1 group-title="港澳台频道",TVBS精彩
 https://hrtv.118138.xyz/hr/VFZCU-eyvuW9qQ.m3u8
-#EXTINF:-1 group-title="港澳台-香港",TVB娱乐新闻
+#EXTINF:-1 group-title="港澳台频道",TVB娱乐新闻
 https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8
-#EXTINF:-1 group-title="港澳台-香港",TVB戏曲
+#EXTINF:-1 group-title="港澳台频道",TVB戏曲
 https://hrtv.118138.xyz/hr/VFZC5oiP5puy.m3u8
-#EXTINF:-1 group-title="港澳台-香港",TVB新闻台
+#EXTINF:-1 group-title="港澳台频道",TVB新闻台
 https://hrtv.118138.xyz/hr/VFZC5paw6Ze75Y-w.m3u8
-#EXTINF:-1 group-title="港澳台-香港",TVB无线新闻
+#EXTINF:-1 group-title="港澳台频道",TVB无线新闻
 https://hrtv.118138.xyz/hr/VFZC5peg57q_5paw6Ze7.m3u8
-#EXTINF:-1 group-title="港澳台-香港",TVB识食
+#EXTINF:-1 group-title="港澳台频道",TVB识食
 https://hrtv.118138.xyz/hr/VFZC6K-G6aOf.m3u8
-#EXTINF:-1 group-title="港澳台-香港",凤凰中文
+#EXTINF:-1 group-title="港澳台频道",凤凰中文
 https://hrtv.118138.xyz/hr/5Yek5Yew5Lit5paH.m3u8
-#EXTINF:-1 group-title="港澳台-香港",凤凰资讯
+#EXTINF:-1 group-title="港澳台频道",凤凰资讯
 https://hrtv.118138.xyz/hr/5Yek5Yew6LWE6K6v.m3u8
-#EXTINF:-1 group-title="港澳台-香港",有线18
+#EXTINF:-1 group-title="港澳台频道",有线18
 https://hrtv.118138.xyz/hr/5pyJ57q_MTg.m3u8
-#EXTINF:-1 group-title="港澳台-香港",翡翠台
+#EXTINF:-1 group-title="港澳台频道",翡翠台
 https://hrtv.118138.xyz/hr/57-h57-g5Y-w.m3u8
-#EXTINF:-1 group-title="港澳台-香港",黄金翡翠台
+#EXTINF:-1 group-title="港澳台频道",黄金翡翠台
 https://hrtv.118138.xyz/hr/6buE6YeR57-h57-g5Y-w.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",KMTV
+#EXTINF:-1 group-title="港澳台频道",KMTV
 https://hrtv.118138.xyz/hr/S01UVg.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",Mnews
+#EXTINF:-1 group-title="港澳台频道",Mnews
 https://hrtv.118138.xyz/hr/TW5ld3M.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",NOW新闻
+#EXTINF:-1 group-title="港澳台频道",NOW新闻
 https://hrtv.118138.xyz/hr/Tk9X5paw6Ze7.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",NOW爆谷粤
+#EXTINF:-1 group-title="港澳台频道",NOW爆谷粤
 https://hrtv.118138.xyz/hr/Tk9X54iG6LC357Kk.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",NOW财经
+#EXTINF:-1 group-title="港澳台频道",NOW财经
 https://hrtv.118138.xyz/hr/Tk9X6LSi57uP.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",RHK31
+#EXTINF:-1 group-title="港澳台频道",RHK31
 https://hrtv.118138.xyz/hr/UkhLMzE.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",VIUTV
+#EXTINF:-1 group-title="港澳台频道",VIUTV
 https://hrtv.118138.xyz/hr/VklVVFY.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",VIUTV6
+#EXTINF:-1 group-title="港澳台频道",VIUTV6
 https://hrtv.118138.xyz/hr/VklVVFY2.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",三立iNEWS
+#EXTINF:-1 group-title="港澳台频道",三立iNEWS
 https://hrtv.118138.xyz/hr/5LiJ56uLaU5FV1M.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",三立台湾
+#EXTINF:-1 group-title="港澳台频道",三立台湾
 https://hrtv.118138.xyz/hr/5LiJ56uL5Y-w5rm-.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",三立新闻
+#EXTINF:-1 group-title="港澳台频道",三立新闻
 https://hrtv.118138.xyz/hr/5LiJ56uL5paw6Ze7.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",三立综合
+#EXTINF:-1 group-title="港澳台频道",三立综合
 https://hrtv.118138.xyz/hr/5LiJ56uL57u85ZCI.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",东森新闻
+#EXTINF:-1 group-title="港澳台频道",东森新闻
 https://hrtv.118138.xyz/hr/5Lic5qOu5paw6Ze7.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",东森综合
+#EXTINF:-1 group-title="港澳台频道",东森综合
 https://hrtv.118138.xyz/hr/5Lic5qOu57u85ZCI.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",中天娱乐
+#EXTINF:-1 group-title="港澳台频道",中天娱乐
 https://hrtv.118138.xyz/hr/5Lit5aSp5aix5LmQ.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",中天新闻
+#EXTINF:-1 group-title="港澳台频道",中天新闻
 https://hrtv.118138.xyz/hr/5Lit5aSp5paw6Ze7.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",中视
+#EXTINF:-1 group-title="港澳台频道",中视
 https://hrtv.118138.xyz/hr/5Lit6KeG.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",中视精彩
+#EXTINF:-1 group-title="港澳台频道",中视精彩
 https://hrtv.118138.xyz/hr/5Lit6KeG57K-5b2p.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",亚洲旅游
+#EXTINF:-1 group-title="港澳台频道",亚洲旅游
 https://hrtv.118138.xyz/hr/5Lqa5rSy5peF5ri4.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",八大第一台
+#EXTINF:-1 group-title="港澳台频道",八大第一台
 https://hrtv.118138.xyz/hr/5YWr5aSn56ys5LiA5Y-w.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",八大精彩
+#EXTINF:-1 group-title="港澳台频道",八大精彩
 https://hrtv.118138.xyz/hr/5YWr5aSn57K-5b2p.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",八大综合
+#EXTINF:-1 group-title="港澳台频道",八大综合
 https://hrtv.118138.xyz/hr/5YWr5aSn57u85ZCI.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",公视
+#EXTINF:-1 group-title="港澳台频道",公视
 https://hrtv.118138.xyz/hr/5YWs6KeG.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",创世电视
+#EXTINF:-1 group-title="港澳台频道",创世电视
 https://hrtv.118138.xyz/hr/5Yib5LiW55S16KeG.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",华视
+#EXTINF:-1 group-title="港澳台频道",华视
 https://hrtv.118138.xyz/hr/5Y2O6KeG.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",华视新闻
+#EXTINF:-1 group-title="港澳台频道",华视新闻
 https://hrtv.118138.xyz/hr/5Y2O6KeG5paw6Ze7.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",卫视中文
+#EXTINF:-1 group-title="港澳台频道",卫视中文
 https://hrtv.118138.xyz/hr/5Y2r6KeG5Lit5paH.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",原住民
+#EXTINF:-1 group-title="港澳台频道",原住民
 https://hrtv.118138.xyz/hr/5Y6f5L2P5rCR.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",台视
+#EXTINF:-1 group-title="港澳台频道",台视
 https://hrtv.118138.xyz/hr/5Y-w6KeG.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",台视综合
+#EXTINF:-1 group-title="港澳台频道",台视综合
 https://hrtv.118138.xyz/hr/5Y-w6KeG57u85ZCI.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",壹电视
+#EXTINF:-1 group-title="港澳台频道",壹电视
 https://hrtv.118138.xyz/hr/5aO555S16KeG.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",寰宇新闻
+#EXTINF:-1 group-title="港澳台频道",寰宇新闻
 https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze7.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",寰宇新闻台湾
+#EXTINF:-1 group-title="港澳台频道",寰宇新闻台湾
 https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze75Y-w5rm-.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",年代新闻
+#EXTINF:-1 group-title="港澳台频道",年代新闻
 https://hrtv.118138.xyz/hr/5bm05Luj5paw6Ze7.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",明珠台
+#EXTINF:-1 group-title="港澳台频道",明珠台
 https://hrtv.118138.xyz/hr/5piO54-g5Y-w.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",民视
+#EXTINF:-1 group-title="港澳台频道",民视
 https://hrtv.118138.xyz/hr/5rCR6KeG.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",民视新闻
+#EXTINF:-1 group-title="港澳台频道",民视新闻
 https://hrtv.118138.xyz/hr/5rCR6KeG5paw6Ze7.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",金光布袋戏
+#EXTINF:-1 group-title="港澳台频道",金光布袋戏
 https://hrtv.118138.xyz/hr/6YeR5YWJ5biD6KKL5oiP.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",靖天娱乐
+#EXTINF:-1 group-title="港澳台频道",靖天娱乐
 https://hrtv.118138.xyz/hr/6Z2W5aSp5aix5LmQ.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",非凡新闻
+#EXTINF:-1 group-title="港澳台频道",非凡新闻
 https://hrtv.118138.xyz/hr/6Z2e5Yeh5paw6Ze7.m3u8
-#EXTINF:-1 group-title="港澳台-台湾/其他",龙华 iE
+#EXTINF:-1 group-title="港澳台频道",龙华 iE
 https://hrtv.118138.xyz/hr/6b6Z5Y2OIGlF.m3u8
-#EXTINF:-1 group-title="港澳台-澳门",澳视澳门
+#EXTINF:-1 group-title="港澳台频道",澳视澳门
 https://hrtv.118138.xyz/hr/5r6z6KeG5r6z6Zeo.m3u8
 #EXTINF:-1 tvg-name="睛彩竞技" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/睛彩竞技.png" group-title="咪咕频道",睛彩竞技
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227670/index.m3u8
