@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Download playlist
-        run: curl -fsSL "https://aka.doubaocdn.com/s/q8MuLiOqO7" -o APTV.m3u
+        run: curl -fsSL "https://aka.doubaocdn.com/s/qyHD6VRVvk" -o APTV.m3u
       - name: Commit playlist
         run: |
           git config user.name "bot"
